@@ -1,12 +1,12 @@
 {
-  "name": "finance-tracker",
+  "name": "finance_app_control",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:pages": "VITE_BASE_PATH=/no_money/ vite build",
+    "build:pages": "VITE_BASE_PATH=/finance_app_control/ vite build",
     "preview": "vite preview",
     "deploy": "npm run build:pages && gh-pages -d dist"
   },

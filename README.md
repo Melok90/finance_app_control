@@ -1,6 +1,6 @@
-# Finance Tracker (PWA UI)
+# finance_app_control
 
-React + Vite версия вашего Finance Tracker без CDN/Babel в рантайме.
+React + Vite версия приложения `finance_app_control` без CDN/Babel в рантайме.
 
 ## Что сделано
 - Перенос из одного HTML в проектную структуру (`src/`, `package.json`, Vite).
@@ -28,10 +28,10 @@ npm run preview
 Если `VITE_FIREBASE_CONFIG` не задан, приложение работает только на `localStorage`.
 
 ## GitHub Pages
-Для репозитория `Melok90/no_money`:
+Для репозитория `Melok90/finance_app_control`:
 ```bash
 npm install
 npm run deploy
 ```
 
-`deploy` использует `base=/no_money/` и публикует `dist/` через `gh-pages`.
+`deploy` использует `base=/finance_app_control/` и публикует `dist/` через `gh-pages`.
